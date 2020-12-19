@@ -7,7 +7,8 @@ This is my smart automation documentation. Since I'm working with different smar
 * [Abfallkalender / Garbage collection calendar](https://github.com/repohub/fhem/wiki/Garbage-collection-calendar)
 
 ## Page overview
-![FTUI start page](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_home.png)
+![FTUI start page](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_home.png)<br>
+![FTUI rollershutter page](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_rollershutter_page.png)
 
 
 
