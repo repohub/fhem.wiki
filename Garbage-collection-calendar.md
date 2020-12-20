@@ -5,7 +5,7 @@ Goal of this section is to show garbage collection information in my FTUI instan
 Gimmicks are time until day of collection as bubble and on day of collection change background colour.
 
 ### Helper script
-First of all we need ics or calendar data to show the garbage collection date. I did not wanted to use google calendar or similar as I need my privacy. Therefore I collect the data directly from the garbage collection companies in Berlin called BSR and ALBA. Unfortunately there pages do not provide the data directly, but with some tricks the ics files can be downloaded. Please see the script [abfall2ics_public.sh](https://github.com/repohub/fhem/blob/main/helper_scripts/abfall2ics_public.sh) directly for further step by step information.
+First of all we need ics or calendar data to show the garbage collection date. I did not wanted to use google calendar or similar as I need my privacy. Therefore I collect the data directly from the garbage collection companies in Berlin called BSR and ALBA. Unfortunately their pages do not provide the data directly, but with some tricks the ics files can be downloaded. Please see the script [abfall2ics_public.sh](https://github.com/repohub/fhem/blob/main/helper_scripts/abfall2ics_public.sh) directly for further step by step information.
 
 ### fhem.cfg
 Next step is adding the calendar information to fhem.
