@@ -15,8 +15,7 @@ The user terminals in the flats are either another Raspberry Pi 3 with touchdisp
 Everything is connected via LAN or WLAN.
 
 ## My modules
-* Roller shutter (documentation in progress)
-* Window contact (documentation in progress)
+* [Roller shutter and window contact](https://github.com/repohub/fhem/wiki/Roller-shutter-and-window-contacts)
 * [Abfallkalender / Garbage collection calendar](https://github.com/repohub/fhem/wiki/Garbage-collection-calendar)
 * Telegram Bot (Younger people always forget to bring out the garbage for collection)
 * Weather (Elderly people love weather forecast)
