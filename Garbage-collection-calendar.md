@@ -1,6 +1,7 @@
 ## Abfallkalender / Garbage collection calendar
 Goal of this section is to show garbage collection information in my FTUI instance:<br><br>
-![FTUI screenshot of wastebin](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_waste.png)
+![FTUI screenshot of wastebin](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_waste.png)<br>
+![FTUI screenshot of wastebin warn](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_waste_warn.png)
 
 Gimmicks are time until day of collection as bubble and on day of collection change background colour.
 
