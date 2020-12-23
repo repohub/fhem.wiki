@@ -14,6 +14,8 @@ In my setting I use a Raspberry Pi 1B as main system, therefore I have chosen fh
 The user terminals in the flats are either another Raspberry Pi 3 with touchdisplay or simple tablets.
 Everything is connected via LAN or WLAN.
 
+<img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/verteilerschrank_basic2.jpg" height="600">
+
 ## My modules
 * [Roller shutter and window contact](https://github.com/repohub/fhem/wiki/Roller-shutter-and-window-contacts)
 * [Abfallkalender / Garbage collection calendar](https://github.com/repohub/fhem/wiki/Garbage-collection-calendar)
