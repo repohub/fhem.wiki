@@ -6,6 +6,7 @@ The phone is attached to a fritzbox 7170 with asterisk applied to communicate be
 
 <img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/panel_downstairs_front.jpg" height="350">
 <img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/panel_downstairs_front_dark.jpg" height="350">
+
 <img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/panel_downstairs_back.jpg" height="400">
 <img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/panel_downstairs_full.jpg" height="400">
 
