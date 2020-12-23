@@ -1,14 +1,26 @@
 ## Roller shutter and window contacts full setup
+This is the description of my main module and the actual reason of the project. On the market there are several solutions available but the most of them are wireless because most people can only refurbish there settings and do not start from scratch. 
+
 (TODO)
 
-<img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/platine_setup.svg" width="600">
+<img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/platine_setup.svg" width="900">
 
 ## Roller shutter board
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/platine_rollershutter_sketch.jpg" width="300">
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/platine_rollershutter_parts.jpg" width="300">
+As shown we built our own relay boards to put behind the roller shutter switch. The relays are locked against each other to prevent errors. The sketch looked likes this:
+
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/platine_rollershutter_sketch.jpg" height="200">
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/platine_rollershutter_parts.jpg" height="200">
+
+In our setting we put a 4-wire telephone cable from the distribution cabinet to each roller shutter switch. With this setup it is possible to control from a central point every roller shutter. For caution we added an emergency contact (the 'Notkontakt') which will be applied to doors. If this contact is open, the roller shutter can not be started remotely or stops action.
+
+The second step are several 8 Channel RS485 MODBUS RTU relay boards type R421A08 to control them from the Raspberry Pi. For the helper function I used the module from [Erriez / R421A08-rs485-8ch-relay-board](https://github.com/Erriez/R421A08-rs485-8ch-relay-board).
+
 
 ## Window sensors
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_front.jpg" width="300">
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_back.jpg" width="300">
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_closed.jpg" width="300">
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_open.jpg" width="300">
+To observe the window state we added window contacts on all windows. From the roller shutter switch socket another thin wire was added to above the window. We used selfmade contacts (PIC PMC-1001TH Reed-Kontakt 1 Schließer 180 V/DC, 130 V/AC 0.7 A 10 W) with 3D printed shells. This is connected to the port window contact ('Fensterkontakt'). To signal the state of the window contacts we used the 4th wire to trigger a gpio port.
+To trigger the contacts are triggered by neodym magnets glued to the window frame.
+
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_front.jpg" height="200">
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_back.jpg" height="200"><br>
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_closed.jpg" height="200">
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_open.jpg" height="200">
