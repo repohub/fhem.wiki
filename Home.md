@@ -19,6 +19,7 @@ Everything is connected via LAN or WLAN.
 ## My modules
 * [Roller shutter and window contact](https://github.com/repohub/fhem/wiki/Roller-shutter-and-window-contacts)
 * [Abfallkalender / Garbage collection calendar](https://github.com/repohub/fhem/wiki/Garbage-collection-calendar)
+* [Mijia Bluetooth Thermometer and Humidity](https://github.com/repohub/fhem/wiki/Mijia-Bluetooth-Thermometer-and-Humidity)
 * Telegram Bot (Younger people always forget to bring out the garbage for collection)
 * Weather (Elderly people love weather forecast)
 * Departure BVG (documentation in progress)
