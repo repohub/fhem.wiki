@@ -29,4 +29,4 @@ The main Raspberry Board is extended by 12 optocouplers to signal the 24V signal
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/optocoupler_schematic.png" height="200">
 
 The helper script is very simple. It is just an infinity loop which sends every state change to a mqtt. If a window is open fhem changes the background in the rollershutter FTUI page to red otherwise it is stays grey.
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_rollershutter_page.png" height="200">
+![FTUI rollershutter page](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_rollershutter_page.png)
