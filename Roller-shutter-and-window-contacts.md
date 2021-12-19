@@ -25,11 +25,15 @@ To trigger the contacts are triggered by neodym magnets glued to the window fram
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_closed.jpg" height="200">
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_open.jpg" height="200">
 
-The main Raspberry Board is extended by 16 optocouplers to signal the 24V signal to the Raspberry GPIO, as shown below
-<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/optocoupler_schematic.png" height="200">
-
 ## Raspberry Pi integration
-The Raspberry Pi 1B has only 15 GPIO ports without the serial ports on the main P1 header as seen [here](https://elinux.org/RPi_Low-level_peripherals#General_Purpose_Input.2FOutput_.28GPIO.29). Therefore I added the P5 header as well to get four more GPIO ports an other 5V, 3.3V and two GNDs. 
+### Roller shutter
+Connection is done via RS485 using the modbus protocol. The RS485 module is directly connected to the serial pins TXD0/GPIO14 and RXD0/GPIO15.
+
+### Window contacts
+The Raspberry Pi 1B has only 15 GPIO ports without the serial ports on the main P1 header as seen [here](https://elinux.org/RPi_Low-level_peripherals#General_Purpose_Input.2FOutput_.28GPIO.29). Therefore I added the P5 header as well to get four more GPIO ports an other 5V, 3.3V and two GNDs.
+
+The 24V signal is galvanic separated to the 3.3V Raspberry GPIO via opto couplers as shown below
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/optocoupler_schematic.png" height="200">
 
 ## Helper scripts
 The helper script is very simple. It is just an infinity loop which sends every state change to a mqtt. 
