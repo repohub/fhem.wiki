@@ -21,11 +21,12 @@ Each flat is equipped with an user terminal which is either another Raspberry Pi
 In this section the modules are linked. Every module is explained on a single page.
 
 * [Roller shutter and window contact](https://github.com/repohub/fhem/wiki/Roller-shutter-and-window-contacts)
+* Presence / Anwesenheit
 * [Abfallkalender / Garbage collection calendar](https://github.com/repohub/fhem/wiki/Garbage-collection-calendar)
 * [Mijia Bluetooth Thermometer and Humidity](https://github.com/repohub/fhem/wiki/Mijia-Bluetooth-Thermometer-and-Humidity)
 * Telegram Bot (Younger people always forget to bring out the garbage for collection)
 * Weather (Elderly people love weather forecast)
-* Departure BVG (documentation in progress)
+* Departure times of one [BVG](https://www.bvg.de) stop (documentation in progress)
 
 ## Some impressions
 ![FTUI start page](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_home.png)<br>
