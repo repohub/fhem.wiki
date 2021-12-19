@@ -1,11 +1,11 @@
-## Roller shutter and window contacts full setup
+## Roller shutter and window contacts
 This is the description of my main module and the actual reason of the project. On the market there are several solutions available but the most of them are wireless because most people can only refurbish there settings and do not start from scratch. 
 
 (TODO)
 
 <img src="https://raw.githubusercontent.com/repohub/fhem/main/wiki_pictures/platine_setup.svg" width="900">
 
-## Roller shutter board
+## Technical information about the roller shutter board
 As shown we built our own relay boards to put behind the roller shutter switch. The relays are locked against each other to prevent errors. The sketch looked likes this:
 
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/platine_rollershutter_sketch.jpg" height="200">
@@ -16,7 +16,7 @@ In our setting we put a 4-wire telephone cable from the distribution cabinet to 
 The second step are several 8 Channel RS485 MODBUS RTU relay boards type R421A08 to control them from the Raspberry Pi. For the helper function I used the module from [Erriez / R421A08-rs485-8ch-relay-board](https://github.com/Erriez/R421A08-rs485-8ch-relay-board).
 
 
-## Window sensors
+##  Technical information about the window sensors
 To observe the window state we added window contacts on all windows. From the roller shutter switch socket another thin wire was added to above the window. We used selfmade contacts (PIC PMC-1001TH Reed-Kontakt 1 Schließer 180 V/DC, 130 V/AC 0.7 A 10 W) with 3D printed shells. This is connected to the port window contact ('Fensterkontakt'). To signal the state of the window contacts we used the 4th wire to trigger a gpio port.
 To trigger the contacts are triggered by neodym magnets glued to the window frame.
 
@@ -28,5 +28,12 @@ To trigger the contacts are triggered by neodym magnets glued to the window fram
 The main Raspberry Board is extended by 12 optocouplers to signal the 24V signal to the Raspberry GPIO, as shown below
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/optocoupler_schematic.png" height="200">
 
-The helper script is very simple. It is just an infinity loop which sends every state change to a mqtt. If a window is open fhem changes the background in the rollershutter FTUI page to red otherwise it is stays grey.
+## Helper scripts
+The helper script is very simple. It is just an infinity loop which sends every state change to a mqtt. 
+
+## Fhem
+
+## FTUI
+
+If a window is open fhem changes the background in the rollershutter FTUI page to red otherwise it is stays grey.
 ![FTUI rollershutter page](https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_rollershutter_page.png)
