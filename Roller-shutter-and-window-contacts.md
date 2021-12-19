@@ -24,3 +24,9 @@ To trigger the contacts are triggered by neodym magnets glued to the window fram
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_back.jpg" height="200"><br>
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_closed.jpg" height="200">
 <img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/window_sensor_window_open.jpg" height="200">
+
+The main Raspberry Board is extended by 12 optocouplers to signal the 24V signal to the Raspberry GPIO, as shown below
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/optocoupler_schematic.png" height="200">
+
+The helper script is very simple. It is just an infinity loop which sends every state change to a mqtt. If a window is open fhem changes the background in the rollershutter FTUI page to red otherwise it is stays grey.
+<img src="https://github.com/repohub/fhem/raw/main/wiki_pictures/fhem_rollershutter_page.png" height="200">
